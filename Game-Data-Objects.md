@@ -33,9 +33,9 @@ UserObject:
 CardObject:
 ```
 {
+"id": string,
 "territoryId": string,
-"type": [ "infantry", "cavalry", "artillery" ],
-"cardId": string
+"type": [ "infantry", "cavalry", "artillery" ]
 }
 ```
 
